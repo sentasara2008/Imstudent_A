@@ -24,3 +24,5 @@ def student_b_feature():
     print("Это новая функция от Сони")
 
 student_b_feature()
+#Изменения Жени
+print("Hello")
